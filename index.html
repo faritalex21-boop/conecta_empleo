@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo | Tu próximo paso profesional</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Conecta Empleo, inicio">
+      <span class="brand-mark">CE</span>
+      <span>Conecta <strong>Empleo</strong></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <button class="nav-link active" data-screen="student">Estudiantes</button>
+      <button class="nav-link" data-screen="professional">Profesionales</button>
+      <button class="nav-link" data-screen="career">Cambio de sector</button>
+    </nav>
+    <button class="profile-btn" aria-label="Perfil de usuario">FC</button>
+  </header>
+
+  <main>
+    <!-- PANTALLA 1: ESTUDIANTES -->
+    <section class="screen active" id="student">
+      <div class="hero">
+        <div>
+          <p class="eyebrow">TU PRIMER GRAN PASO</p>
+          <h1>Encuentra tu primera<br><span>oportunidad profesional.</span></h1>
+          <p class="hero-copy">Prácticas y empleos que conectan con tu carrera, habilidades y metas.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="art-circle">✦</div><div class="art-card">¡Tu talento<br>tiene futuro!</div></div>
+      </div>
+
+      <div class="search-panel">
+        <label for="student-search">¿Qué oportunidad estás buscando?</label>
+        <div class="search-row">
+          <input id="student-search" type="search" placeholder="Ej. Practicante de sistemas">
+          <select aria-label="Modalidad"><option>Todas las modalidades</option><option>Presencial</option><option>Híbrido</option><option>Remoto</option></select>
+          <button class="btn btn-primary" id="student-search-btn">Buscar empleos</button>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <div><p class="eyebrow">SELECCIÓN INTELIGENTE</p><h2>Recomendado para ti</h2></div>
+        <span class="pill">✦ Asistente IA</span>
+      </div>
+      <div class="ai-banner">
+        <div class="ai-icon">✦</div>
+        <div class="ai-text"><strong>Encontramos oportunidades compatibles con tu perfil.</strong><p>Basado en tu carrera, habilidades y preferencias. Puedes cambiar estos criterios cuando quieras.</p></div>
+        <button class="btn btn-outline" id="student-ai">Ver recomendaciones</button>
+      </div>
+      <div class="cards-grid" id="student-jobs">
+        <article class="job-card">
+          <div class="company-row"><span class="company-logo">N</span><span class="tag">Prácticas</span></div>
+          <h3>Practicante de Desarrollo</h3><p class="company">Nexa Digital</p>
+          <div class="job-meta"><span>⌖ Lima / Híbrido</span><span>◷ Medio tiempo</span></div>
+          <p class="job-desc">Apoya al equipo en proyectos web y desarrollo de soluciones digitales.</p>
+          <button class="btn btn-primary apply-btn">Postular</button>
+        </article>
+        <article class="job-card">
+          <div class="company-row"><span class="company-logo purple">T</span><span class="tag">Prácticas</span></div>
+          <h3>Practicante de Datos</h3><p class="company">Tándem Analytics</p>
+          <div class="job-meta"><span>⌖ Remoto</span><span>◷ Medio tiempo</span></div>
+          <p class="job-desc">Participa en el análisis de información y elaboración de reportes.</p>
+          <button class="btn btn-primary apply-btn">Postular</button>
+        </article>
+        <article class="job-card">
+          <div class="company-row"><span class="company-logo orange">P</span><span class="tag">Junior</span></div>
+          <h3>Asistente de TI</h3><p class="company">PuntoTech</p>
+          <div class="job-meta"><span>⌖ Lima / Presencial</span><span>◷ Tiempo completo</span></div>
+          <p class="job-desc">Brinda soporte tecnológico y acompaña la gestión de sistemas.</p>
+          <button class="btn btn-primary apply-btn">Postular</button>
+        </article>
+      </div>
+      <p class="notice" id="student-message" role="status"></p>
+    </section>
+
+    <!-- PANTALLA 2: PROFESIONALES -->
+    <section class="screen" id="professional">
+      <div class="page-intro">
+        <p class="eyebrow">SIGUIENTE NIVEL</p>
+        <h1>Tu experiencia abre <span>nuevas puertas.</span></h1>
+        <p>Encuentra oportunidades alineadas con tus objetivos profesionales.</p>
+      </div>
+      <div class="search-panel">
+        <label for="pro-search">Busca oportunidades por puesto o utiliza la búsqueda por voz</label>
+        <div class="search-row">
+          <input id="pro-search" type="search" placeholder="Ej. Analista de sistemas">
+          <button class="btn btn-secondary" id="voice-btn">🎙 Buscar por voz</button>
+          <button class="btn btn-primary" id="pro-search-btn">Buscar</button>
+        </div>
+        <p class="helper" id="voice-status" role="status">La búsqueda por voz es una demostración; puedes revisar y editar el texto antes de buscar.</p>
+      </div>
+      <div class="filter-row">
+        <select aria-label="Salario"><option>Cualquier salario</option><option>Más de S/ 3,000</option><option>Más de S/ 4,000</option><option>Más de S/ 5,000</option></select>
+        <select aria-label="Modalidad"><option>Todas las modalidades</option><option>Remoto</option><option>Híbrido</option><option>Presencial</option></select>
+        <select aria-label="Ubicación"><option>Cualquier ubicación</option><option>Lima</option><option>Arequipa</option><option>Trabajo remoto</option></select>
+      </div>
+      <div class="section-heading"><div><p class="eyebrow">OPORTUNIDADES DESTACADAS</p><h2>Ofertas para profesionales</h2></div><span class="result-count">3 resultados</span></div>
+      <div class="cards-grid">
+        <article class="job-card">
+          <div class="company-row"><span class="company-logo">A</span><span class="tag">Destacado</span></div>
+          <h3>Analista de Sistemas</h3><p class="company">Andes Tecnología</p>
+          <div class="salary">S/ 4,500 – 5,200</div><div class="job-meta"><span>⌖ Lima</span><span>Híbrido</span></div>
+          <p class="job-desc">Gestiona requerimientos y mejora procesos tecnológicos.</p>
+          <button class="btn btn-outline compare-btn">＋ Comparar oferta</button>
+        </article>
+        <article class="job-card">
+          <div class="company-row"><span class="company-logo purple">C</span><span class="tag">Nuevo</span></div>
+          <h3>Coordinador de TI</h3><p class="company">Cima Consultores</p>
+          <div class="salary">S/ 5,000 – 6,000</div><div class="job-meta"><span>⌖ Lima</span><span>Presencial</span></div>
+          <p class="job-desc">Coordina proyectos y equipos de soporte e infraestructura.</p>
+          <button class="btn btn-outline compare-btn">＋ Comparar oferta</button>
+        </article>
+        <article class="job-card">
+          <div class="company-row"><span class="company-logo orange">V</span><span class="tag">Remoto</span></div>
+          <h3>Consultor de Procesos</h3><p class="company">Vértice Group</p>
+          <div class="salary">S/ 4,200 – 5,000</div><div class="job-meta"><span>⌖ Perú</span><span>Remoto</span></div>
+          <p class="job-desc">Analiza procesos y propone mejoras para clientes.</p>
+          <button class="btn btn-outline compare-btn">＋ Comparar oferta</button>
+        </article>
+      </div>
+      <div class="compare-panel" id="compare-panel" role="status">Selecciona ofertas para compararlas. <span id="compare-count">0 seleccionadas</span></div>
+    </section>
+
+    <!-- PANTALLA 3: CAMBIO DE SECTOR -->
+    <section class="screen" id="career">
+      <div class="page-intro">
+        <p class="eyebrow">TU FUTURO, A TU MANERA</p>
+        <h1>Prepárate para <span>un nuevo camino.</span></h1>
+        <p>Identifica tus habilidades transferibles y descubre cómo acercarte al sector que te interesa.</p>
+      </div>
+      <div class="assessment-panel">
+        <div><div class="step-label">DIAGNÓSTICO DE HABILIDADES</div><h2>¿Hacia qué sector quieres avanzar?</h2><p>Elige un área para recibir sugerencias orientativas.</p></div>
+        <div class="assessment-controls">
+          <label for="career-select">Sector de interés</label>
+          <select id="career-select"><option value="datos">Análisis de datos</option><option value="desarrollo">Desarrollo de software</option><option value="ciberseguridad">Ciberseguridad</option><option value="gestion">Gestión de proyectos</option></select>
+          <button class="btn btn-primary" id="diagnose-btn">Evaluar mis habilidades</button>
+        </div>
+      </div>
+      <div class="section-heading"><div><p class="eyebrow">RESULTADO ORIENTATIVO</p><h2>Tu ruta de aprendizaje</h2></div><span class="pill">✦ Asistente IA</span></div>
+      <div class="diagnosis" id="diagnosis">
+        <div class="score-ring"><strong id="score">65%</strong><span>compatibilidad</span></div>
+        <div class="diagnosis-copy"><h3>¡Tienes una buena base para comenzar!</h3><p id="diagnosis-text">Tus habilidades actuales pueden ayudarte a iniciar una transición hacia análisis de datos. Refuerza conocimientos específicos con una ruta de aprendizaje.</p><p class="helper">Este resultado es una simulación y no representa una evaluación laboral real.</p></div>
+      </div>
+      <div class="section-heading"><div><p class="eyebrow">SIGUIENTE PASO</p><h2>Cursos recomendados</h2></div></div>
+      <div class="cards-grid">
+        <article class="course-card"><span class="course-icon">▦</span><span class="tag">Nivel inicial</span><h3>Fundamentos de análisis de datos</h3><p>Aprende a organizar e interpretar información.</p><div class="course-meta">4 semanas · Certificado</div><button class="btn btn-primary course-btn">Ver curso</button></article>
+        <article class="course-card"><span class="course-icon purple-bg">▤</span><span class="tag">Nivel intermedio</span><h3>Excel y visualización</h3><p>Desarrolla habilidades para analizar y presentar datos.</p><div class="course-meta">3 semanas · Certificado</div><button class="btn btn-primary course-btn">Ver curso</button></article>
+        <article class="course-card"><span class="course-icon orange-bg">⌘</span><span class="tag">Práctico</span><h3>Introducción a SQL</h3><p>Consulta y administra bases de datos.</p><div class="course-meta">5 semanas · Certificado</div><button class="btn btn-primary course-btn">Ver curso</button></article>
+      </div>
+      <p class="notice" id="career-message" role="status"></p>
+    </section>
+  </main>
+
+  <footer><span class="brand-mark small">CE</span><span>Conecta Empleo</span><span class="footer-note">Conectando talento con oportunidades.</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
